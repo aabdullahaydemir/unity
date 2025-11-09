@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/anasayfa.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/denemeler_1.unity
+    guid: 0d7e6b2c321782f41b39f3bfc2182bd0
+  - enabled: 1
+    path: Assets/Scenes/soru.unity
+    guid: c541ff98306bf3b448277f1e970f37d0
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: c920d38debf9b9741b1c7267f8a24438
+  - enabled: 1
+    path: Assets/Scenes/lisans.unity
+    guid: 2f4696a84eac37849925287e1d37f085
+  - enabled: 1
+    path: Assets/Scenes/onlisans.unity
+    guid: 103d05bbf97f7ca4b8dd7528db126311
+  - enabled: 1
+    path: Assets/Scenes/ortaogretim.unity
+    guid: 68aa345c35b805c4dbcfd01a2d1dac54
+  - enabled: 1
+    path: Assets/Scenes/ayarlar.unity
+    guid: 42c665d562e47fd47b7a68fd0b0852f9
+  - enabled: 1
+    path: Assets/Scenes/denemeler_2.unity
+    guid: 6a9515efc14ad6c4797db7b449fdabed
+  - enabled: 1
+    path: Assets/Scenes/denemeler_3.unity
+    guid: fdead68a37775204085fc81a61d4b2a3
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_4.unity
+    guid: a974b48dc7c0f56419a040cf43ec4766
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_5.unity
+    guid: 4f3fa1f0bf66a4e44b6550459d83e104
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_6.unity
+    guid: cb7b4d6c1d114ce4a85fe005b05938e1
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_7.unity
+    guid: 23aa51bafb1fc604b9a2fd7585a222ca
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_8.unity
+    guid: c56327bdb7828e04986f327e35975546
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_9.unity
+    guid: 9a1ca7a35ffcd6448961ba201c1b3116
+  - enabled: 1
+    path: Assets/Scenes/Denemeler_10.unity
+    guid: da4201cda32e02c48965ff2dd0ed8e8f
+  - enabled: 1
+    path: Assets/Scenes/Guncelleme_Sayfasi.unity
+    guid: 5bad22c09d5f64e43a2bc7b41024852d
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: a793f2b766515bc46a932286101a2b7f, type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: ec2268ffdac49684aa5399b29088b665, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: f1dcb9ca02d543a43af7d2241c94b22f, type: 2}
